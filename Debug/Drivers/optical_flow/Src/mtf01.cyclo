@@ -1,3 +1,0 @@
-../Drivers/optical_flow/Src/mtf01.c:12:6:micolink_decode	3
-../Drivers/optical_flow/Src/mtf01.c:33:6:micolink_check_sum	3
-../Drivers/optical_flow/Src/mtf01.c:52:6:micolink_parse_char	14
